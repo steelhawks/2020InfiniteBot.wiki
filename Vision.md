@@ -11,9 +11,10 @@
 * 1/6/2020: Pre-build issues continue, spurs change to Python for Jetson Nano for ease of access but mostly everyone is new to python
 
 # Accomplishments
-* Refined last years vision prototype that was in python to work on power port and loading bay, now also checks for vertices as well
-* Can open camera in python
-* Updated last years python vision code to use python 3
+* Refined last years vision prototype that was in python to work on power port and loading bay, now also checks for vertices as well (1/5/2020)
+* Can open camera in python (1/5/2020)
+* Updated last years python vision code to use python 3 (1/6/2020)
+*
 
 # TODO
 * Decide and get documentation for Flask vs Gstreamer for our current set-up and choose one for driver station streaming
@@ -27,7 +28,7 @@
 ### Day objectives
 * Get GStreamer OR Flask running - 7:30
 * Adapt last year's cargo vision code to work for power cell - 7:30
-* fix area detection on object detection (currently going in the thousand - 7:30
+* fix area detection on object detection (currently going in the thousand - 7:30 - DONE
 
 
 
