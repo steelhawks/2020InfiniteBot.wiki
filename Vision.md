@@ -23,13 +23,17 @@
 * Calculate target distance and needed robot adjustments
 
 # Timeline
-### Tuesday 1/7/20
-* Research flask and gstreamer
-* Program choice to work on the Jetson to send video to driver station
-* One person can work on object detection
+## Tuesday 1/7/20
+### Day objectives
+* Get GStreamer OR Flask running - 7:30
+* Adapt last year's cargo vision code to work for power cell - 7:30
+* fix area detection on object detection (currently going in the thousand - 7:30
+
+
+
 
 # Resources
-* Flask streaming with opencv https://www.pyimagesearch.com/2019/09/02/opencv-stream-video-to-web-browser-html-page/
+* Flask streaming with OpenCV https://www.pyimagesearch.com/2019/09/02/opencv-stream-video-to-web-browser-html-page/
 
 Gstreamer
 * https://gstreamer.freedesktop.org/documentation/?gi-language=c
