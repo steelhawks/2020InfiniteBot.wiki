@@ -14,7 +14,7 @@
 * Refined last years vision prototype that was in python to work on power port and loading bay, now also checks for vertices as well (1/5/2020)
 * Can open camera in python (1/5/2020)
 * Updated last years python vision code to use python 3 (1/6/2020)
-*
+* Fixed frame rate by setting cap properties
 
 # TODO
 * Decide and get documentation for Flask vs Gstreamer for our current set-up and choose one for driver station streaming
