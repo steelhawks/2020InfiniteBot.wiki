@@ -23,7 +23,7 @@
 * Calculate target distance and needed robot adjustments
 
 # Timeline
-## Tuesday 1/7/20
+### Tuesday 1/7/20
 * Research flask and gstreamer
 * Program choice to work on the Jetson to send video to driver station
 * One person can work on object detection
