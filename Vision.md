@@ -8,7 +8,7 @@
 * Pipeline gstreamer issues in C++
 
 ## Build Season
-* 1/6/2019 Pre-build issues continue, spurs change to Python for Jetson Nano for ease of access but mostly everyone is new to python
+* 1/6/2020: Pre-build issues continue, spurs change to Python for Jetson Nano for ease of access but mostly everyone is new to python
 
 # Accomplishments
 * Refined last years vision prototype that was in python to work on power port and loading bay, now also checks for vertices as well
