@@ -34,8 +34,8 @@
 ## Wednesday 1/8/20
 ### Day objectives
 * Get GStreamer OR Flask running - 7:30
-* Test cargo vision code
-* Create method to convert pixels into inches
+* Test cargo vision code and refine it- 5:30
+* Create method to convert pixels into inches 7:30
 
 
 # Resources
