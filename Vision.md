@@ -9,6 +9,7 @@
 
 ## Build Season
 * 1/6/2020: Pre-build issues continue, spurs change to Python for Jetson Nano for ease of access but mostly everyone is new to python
+* Lacked method to power vision lights and use them to test for object detection
 
 # Accomplishments
 * Refined last years vision prototype that was in python to work on power port and loading bay, now also checks for vertices as well (1/5/2020)
@@ -26,11 +27,15 @@
 # Timeline
 ## Tuesday 1/7/20
 ### Day objectives
-* Get GStreamer OR Flask running - 7:30
-* Adapt last year's cargo vision code to work for power cell - 7:30
+* Get GStreamer OR Flask running - 7:30 - NOT DONE
+* Adapt last year's cargo vision code to work for power cell - 7:30- NEED TO TEST
 * fix area detection on object detection (currently going in the thousand - 7:30 - DONE
 
-
+## Wednesday 1/8/20
+### Day objectives
+* Get GStreamer OR Flask running - 7:30
+* Test cargo vision code
+* Create method to convert pixels into inches
 
 
 # Resources
