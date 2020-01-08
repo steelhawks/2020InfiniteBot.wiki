@@ -35,8 +35,8 @@
 ### objectives
 * Test ball vision code and refine it- 5:30
 * Create a method to convert pixels into inches - 7:30
-* Research viability of FRC dashboard- 4:00
-* Get something streaming to the driver station - 7:30
+* Research FRC dashboard- Ongoing
+* Get something streaming to the driver station (GStreamer/Flask) - 7:30
 
 
 
