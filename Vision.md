@@ -10,12 +10,15 @@
 ## Build Season
 * 1/6/2020: Pre-build issues continue, spurs change to Python for Jetson Nano for ease of access but mostly everyone is new to python
 * Lacked method to power vision lights and use them to test for object detection
+* Frame rate problems - SOLVED
+* "Failed to load 'canberra-gtk-module' " during gstreamer
 
 # Accomplishments
 * Refined last years vision prototype that was in python to work on power port and loading bay, now also checks for vertices as well (1/5/2020)
-* Can open camera in python (1/5/2020)
+* Can open camera in python (1/5/2020) 
 * Updated last years python vision code to use python 3 (1/6/2020)
-* Fixed frame rate by setting cap properties
+* Fixed frame rate by setting cap properties - 2nd gstreamer link(1/7/20)
+
 
 # TODO
 * Decide and get documentation for Flask vs Gstreamer for our current set-up and choose one for driver station streaming
