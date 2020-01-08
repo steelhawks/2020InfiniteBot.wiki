@@ -1,10 +1,10 @@
 
 
-Plans/Objectives
-Research PID, Solenoids, Motors, Encoders Sensors.(1/7/20)
-Incorporate PID into code before the end of the week
-Accomplishments
-Learned about default command
-Initialize the TalonFX and the Solenoid
-Resources/Docs
-https://frc-pdr.readthedocs.io/en/latest/control/pid_control.html
+#Plans/Objectives
+*Research PID, Solenoids, Motors, Encoders Sensors.(1/10/20)
+*Incorporate PID into code before the end of the weekend
+#Accomplishments
+*Learned about default command
+*Initialize the TalonFX and the Solenoid
+#Resources/Docs
+*https://frc-pdr.readthedocs.io/en/latest/control/pid_control.html
