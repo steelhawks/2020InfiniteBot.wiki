@@ -27,7 +27,7 @@
 # Timeline
 ## Tuesday 1/7/20
 ### Day objectives
-* Get GStreamer OR Flask running - 7:30 - NOT DONE
+* Get GStreamer OR Flask running - 7:30 - RAN INTO H264 DECODE ERROR
 * Adapt last year's cargo vision code to work for power cell - 7:30- NEED TO TEST
 * fix area detection on object detection (currently going in the thousand - 7:30 - DONE
 
