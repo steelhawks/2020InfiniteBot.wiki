@@ -41,7 +41,10 @@
 * Research FRC dashboard- Ongoing
 * Get something streaming to the driver station (GStreamer/Flask) - 7:30
 
-
+## Thursday 1/9/20
+### objectives
+* Get h264 streaming, encoding, and decoding working with omxh264enc- 5:00
+* tbd
 
 # Resources
 * Flask streaming with OpenCV https://www.pyimagesearch.com/2019/09/02/opencv-stream-video-to-web-browser-html-page/
