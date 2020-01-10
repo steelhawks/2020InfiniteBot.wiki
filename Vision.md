@@ -10,15 +10,18 @@
 ## Build Season
 * 1/6/2020: Pre-build issues continue, spurs change to Python for Jetson Nano for ease of access but mostly everyone is new to python
 * Lacked method to power vision lights and use them to test for object detection
-* Frame rate problems - SOLVED
-* "Failed to load 'canberra-gtk-module' " during gstreamer
+* Frame rate problems - SOLVED through setting cap properties-2nd gstreamer link
+* "Failed to load 'canberra-gtk-module' " during gstreamer - SOLVED by 
+*gstreamer issues with decoding - SOLVED by
+
 
 # Accomplishments
 * Refined last years vision prototype that was in python to work on power port and loading bay, now also checks for vertices as well (1/5/2020)
 * Can open camera in python (1/5/2020) 
 * Updated last years python vision code to use python 3 (1/6/2020)
 * Fixed frame rate by setting cap properties - 2nd gstreamer link(1/7/20)
-
+* network tables and webpage dashboard set up (1/9/20)
+* got gstreamer running (1/9/20)
 
 # TODO
 * Decide and get documentation for Flask vs Gstreamer for our current set-up and choose one for driver station streaming
@@ -43,8 +46,16 @@
 
 ## Thursday 1/9/20
 ### objectives
-* Get h264 streaming, encoding, and decoding working with omxh264enc- 5:00
-* tbd
+* Get h264 streaming, encoding, and decoding working with omxh264enc- 5:00 - DONE
+* get object detection to stop displaying width as height and vice versa - 4:00 DONE
+* setup picture vision testing - 5:00 - DONE
+
+
+## Friday 1/10/13
+### objectives
+* integrate gstreamer code with weijian's network table code
+* create separate color masks for ball and reflective objects - 2:00
+* try out ball detection on picture of power cell and get it to consistent recognize it 6:00
 
 # Resources
 * Flask streaming with OpenCV https://www.pyimagesearch.com/2019/09/02/opencv-stream-video-to-web-browser-html-page/
