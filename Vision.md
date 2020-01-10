@@ -11,8 +11,8 @@
 * 1/6/2020: Pre-build issues continue, spurs change to Python for Jetson Nano for ease of access but mostly everyone is new to python
 * Lacked method to power vision lights and use them to test for object detection
 * Frame rate problems - SOLVED through setting cap properties-2nd gstreamer link
-* "Failed to load 'canberra-gtk-module' " during gstreamer - SOLVED by 
-*gstreamer issues with decoding - SOLVED by
+* "Failed to load 'canberra-gtk-module' " during gstreamer - SOLVED by tinker with the tkinter settings
+* Error with decoding h264 encoded video from x264enc - SOLVED by converting to omxh264enc, and switching to avdec_h264 and h264depay for decoding
 
 
 # Accomplishments
