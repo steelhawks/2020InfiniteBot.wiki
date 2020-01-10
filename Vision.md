@@ -34,28 +34,28 @@
 ## Tuesday 1/7/20
 ### objectives
 * Get GStreamer OR Flask running - 7:30 - RAN INTO H264 DECODE ERROR
-* Adapt last year's cargo vision code to work for power cell - 7:30- NEED TO TEST
+* Adapt last year's cargo vision code to work for power cell - 7:30 - NEED TO TEST
 * fix area detection on object detection (currently going in the thousand - 7:30 - DONE
 
 ## Wednesday 1/8/20
 ### objectives
-* Test ball vision code and refine it- 5:30
-* Create a method to convert pixels into inches - 7:30
-* Research FRC dashboard- Ongoing
-* Get something streaming to the driver station (GStreamer/Flask) - 7:30
+* Test ball vision code and refine it- 5:30 - DONE
+* Create a method to convert pixels into inches - 7:30 - DONE
+* Get something streaming to the driver station (GStreamer/Flask) - 7:30 - RAN INTO H264 DECODE ERROR
+* Research FRC dashboard - Ongoing
 
 ## Thursday 1/9/20
 ### objectives
-* Get h264 streaming, encoding, and decoding working with omxh264enc- 5:00 - DONE
 * get object detection to stop displaying width as height and vice versa - 4:00 DONE
+* Get h264 streaming, encoding, and decoding working with omxh264enc- 5:00 - DONE
 * setup picture vision testing - 5:00 - DONE
 
 
 ## Friday 1/10/13
 ### objectives
-* integrate gstreamer code with weijian's network table code
 * create separate color masks for ball and reflective objects - 2:00
-* try out ball detection on picture of power cell and get it to consistent recognize it 6:00
+* integrate gstreamer code with Weijian's network table code - 5:00
+* try out ball detection on picture of power cell and get it to consistent recognize it - 6:00
 
 # Resources
 * Flask streaming with OpenCV https://www.pyimagesearch.com/2019/09/02/opencv-stream-video-to-web-browser-html-page/
