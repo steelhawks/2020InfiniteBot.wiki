@@ -53,9 +53,11 @@
 
 ## Friday 1/10/13
 ### objectives
-* create separate color masks for ball and reflective objects - 2:00
-* integrate gstreamer code with Weijian's network table code - 5:00
-* try out ball detection on picture of power cell and get it to consistent recognize it - 6:00
+* create separate color masks for ball and reflective objects - 2:00 - DONE
+* Get h265 streaming, encoding, and decoding working with omxh265enc - 5:00 - DONE (9:25 AM)
+* integrate gstreamer code with Weijian's network table code - 5:00 - DONE
+* try out ball detection on picture of power cell and get it to consistent recognize it - 6:00 - UNSURE 
+* work on custom driver dashboard to toggle settings - 7:00 - DONE
 
 # Resources
 * Flask streaming with OpenCV https://www.pyimagesearch.com/2019/09/02/opencv-stream-video-to-web-browser-html-page/
