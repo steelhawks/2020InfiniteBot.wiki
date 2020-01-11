@@ -56,8 +56,14 @@
 * create separate color masks for ball and reflective objects - 2:00 - DONE
 * Get h265 streaming, encoding, and decoding working with omxh265enc - 5:00 - DONE (9:25 AM)
 * integrate gstreamer code with Weijian's network table code - 5:00 - DONE
-* try out ball detection on picture of power cell and get it to consistent recognize it - 6:00 - UNSURE 
+* try out ball detection on picture of power cell and get it to consistent recognize it - 6:00 - MOVED TO TOMMOROW TO TEST ON VIDEO THROUGH JETSON 
 * work on custom driver dashboard to toggle settings - 7:00 - DONE
+
+## Saturday 1/11/13
+### objectives
+* fix errors with inputs on vision webpage (currently inversed) - 12:00
+* fix bay input starting port detection - 10:00
+* get object detections methods on jetson and test - 4:00 
 
 # Resources
 * Flask streaming with OpenCV https://www.pyimagesearch.com/2019/09/02/opencv-stream-video-to-web-browser-html-page/
