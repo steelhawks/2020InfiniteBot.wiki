@@ -61,9 +61,9 @@
 
 ## Saturday 1/11/13
 ### objectives
-* fix errors with inputs on vision webpage (currently inversed) - 12:00
-* fix bay input starting port detection - 10:00
-* get object detections methods on jetson and test - 4:00 
+* fix bay input starting port detection - 10:30
+* fix errors with inputs on vision webpage (currently inversed) - 11:00
+* get object detections methods on jetson and test - 3:00 
 
 # Resources
 * Flask streaming with OpenCV https://www.pyimagesearch.com/2019/09/02/opencv-stream-video-to-web-browser-html-page/
