@@ -61,9 +61,14 @@
 
 ## Saturday 1/11/13
 ### objectives
-* fix bay input starting port detection - 10:30
-* fix errors with inputs on vision webpage (currently inversed) - 11:00
-* get object detections methods on jetson and test - 3:00 
+* fix bay input starting port detection - 10:30 - DONE
+* fix errors with inputs on vision webpage (currently inversed) - 11:00 - DONE
+* get object detections methods on jetson and test - 3:00 -DONE
+
+## MONDAY 1/13/13
+### objectives
+* refine ball calibration settings - - 5:00
+* push data to roborio over networktables - 7:30
 
 # Resources
 * Flask streaming with OpenCV https://www.pyimagesearch.com/2019/09/02/opencv-stream-video-to-web-browser-html-page/
