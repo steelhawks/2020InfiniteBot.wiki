@@ -63,11 +63,13 @@
 ### objectives
 * fix bay input starting port detection - 10:30 - DONE
 * fix errors with inputs on vision webpage (currently inversed) - 11:00 - DONE
-* get object detections methods on jetson and test - 3:00 -DONE
+* get object detections methods on jetson and test - 3:00 - DONE
+* refine ball calibration settings - 8:00 - Ongoing
 
-## MONDAY 1/13/13
+## Tuesday 1/13/13
 ### objectives
-* refine ball calibration settings - - 5:00
+* refine ball calibration settings - 5:00
+* hit 120fps vision processing - 6:00
 * push data to roborio over networktables - 7:30
 
 # Resources
