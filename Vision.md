@@ -66,7 +66,7 @@
 * get object detections methods on jetson and test - 3:00 - DONE
 * refine ball calibration settings - 8:00 - Ongoing
 
-## Tuesday 1/13/13
+## Tuesday 1/14/13
 ### objectives
 * refine ball calibration settings - 5:00
 * hit 120fps vision processing - 6:00
