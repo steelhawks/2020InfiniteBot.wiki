@@ -51,7 +51,7 @@
 * setup picture vision testing - 5:00 - DONE
 
 
-## Friday 1/10/13
+## Friday 1/10/20
 ### objectives
 * create separate color masks for ball and reflective objects - 2:00 - DONE
 * Get h265 streaming, encoding, and decoding working with omxh265enc - 5:00 - DONE (9:25 AM)
@@ -59,18 +59,25 @@
 * try out ball detection on picture of power cell and get it to consistent recognize it - 6:00 - MOVED TO TOMMOROW TO TEST ON VIDEO THROUGH JETSON 
 * work on custom driver dashboard to toggle settings - 7:00 - DONE
 
-## Saturday 1/11/13
+## Saturday 1/11/20
 ### objectives
 * fix bay input starting port detection - 10:30 - DONE
 * fix errors with inputs on vision webpage (currently inversed) - 11:00 - DONE
 * get object detections methods on jetson and test - 3:00 - DONE
 * refine ball calibration settings - 8:00 - Ongoing
 
-## Tuesday 1/14/13
+## Tuesday 1/14/20
 ### objectives
-* refine ball calibration settings - 5:00
-* hit 120fps vision processing - 6:00
-* push data to roborio over networktables - 7:30
+* refine ball calibration settings - 5:00 - NOT DONE
+* hit 120fps vision processing - 6:00 - DONE
+* push data to roborio over networktables - 7:30 - NOT DONE
+
+## Friday 1/17/20
+### objectives 
+* push data to roborio over networktables - 1:00
+* alignment method - 4:00
+* fix distance inch pixel conversion for new camera - 5:00
+* create method to detect real object dimensions regardless of distance - 7:00
 
 # Resources
 * Flask streaming with OpenCV https://www.pyimagesearch.com/2019/09/02/opencv-stream-video-to-web-browser-html-page/
