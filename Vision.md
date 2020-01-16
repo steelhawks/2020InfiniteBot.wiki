@@ -80,7 +80,8 @@
 * create method to detect real object dimensions regardless of distance - 7:00
 
 # Resources
-* Flask streaming with OpenCV https://www.pyimagesearch.com/2019/09/02/opencv-stream-video-to-web-browser-html-page/
+Flask streaming with OpenCV 
+* https://www.pyimagesearch.com/2019/09/02/opencv-stream-video-to-web-browser-html-page/
 
 Gstreamer
 * https://gstreamer.freedesktop.org/documentation/?gi-language=c
