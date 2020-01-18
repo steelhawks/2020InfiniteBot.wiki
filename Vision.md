@@ -72,7 +72,7 @@
 * hit 120fps vision processing - 6:00 - DONE
 * push data to roborio over networktables - 7:30 - NOT DONE
 
-## Friday 1/17/20
+## Saturday 1/17/20
 ### objectives 
 * push data to roborio over networktables - 1:00
 * alignment method - 4:00
