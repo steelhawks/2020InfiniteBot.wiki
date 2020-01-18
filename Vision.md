@@ -72,12 +72,20 @@
 * hit 120fps vision processing - 6:00 - DONE
 * push data to roborio over networktables - 7:30 - NOT DONE
 
-## Saturday 1/17/20
+## Friday 1/17/20
 ### objectives 
-* push data to roborio over networktables - 1:00
+* push data to roborio over networktables - 1:00 - ERROR WITH JSON PACKAGES
+* develop animation interface as backup to video streaming - 3:00 - DONE, FOR POWER CELL
+* alignment method - 4:00 - CODED, NEEDS TO BE TESTED
+* fix distance inch pixel conversion for new camera - 5:00 - FINISHING CALCULATIONS
+* create method to detect real object dimensions regardless of distance - 7:00 - DONE
+
+## Saturday 1/18/20
+### objectives 
+* push data to roborio over networktables - 2:00
+* develop animation interface as backup to video streaming (for everything but power cell) - 3:00
 * alignment method - 4:00
 * fix distance inch pixel conversion for new camera - 5:00
-* create method to detect real object dimensions regardless of distance - 7:00
 
 # Resources
 Flask streaming with OpenCV 
