@@ -13,6 +13,7 @@
 * Frame rate problems - SOLVED through setting cap properties-2nd gstreamer link
 * "Failed to load 'canberra-gtk-module' " during gstreamer - SOLVED by tinker with the tkinter settings
 * Error with decoding h264 encoded video from x264enc - SOLVED by converting to omxh264enc, and switching to avdec_h264 and h264depay for decoding
+* OpenCv Ubuntu errors, reinstall through link in resources, will improve vision speed too
 
 
 # Accomplishments
@@ -82,10 +83,24 @@
 
 ## Saturday 1/18/20
 ### objectives 
-* push data to roborio over networktables - 2:00
-* develop animation interface as backup to video streaming (for everything but power cell) - 3:00
-* alignment method - 4:00
-* fix distance inch pixel conversion for new camera - 5:00
+* push data to roborio over networktables - 2:00 - DONE
+* develop animation interface as backup to video streaming (for everything but power cell) - 3:00 - NOT DONE
+* alignment method - 4:00 - NOT DONE
+* fix distance inch pixel conversion for new camera - 5:00 - NOT DONE
+
+### Monday
+## Objectives
+ * Finish alignment method and test
+
+### Tuesday
+## objectives
+* Create animations for hex and port
+
+### Wednesday 
+## objectives 
+* Wednesday - Create distance pixel to inch conversion 
+
+
 
 # Resources
 Flask streaming with OpenCV 
@@ -101,3 +116,5 @@ Tensorflow
 Network Tables
 * https://github.com/robotpy/pynetworktables/blob/master/pynetworktables/table.py 
 
+OpenCv
+*https://linuxize.com/post/how-to-install-opencv-on-ubuntu-18-04/
