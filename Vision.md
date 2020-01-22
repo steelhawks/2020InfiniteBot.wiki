@@ -88,17 +88,17 @@
 * alignment method - 4:00 - NOT DONE
 * fix distance inch pixel conversion for new camera - 5:00 - NOT DONE
 
-### Monday
-## Objectives
- * Finish alignment method and test
+## Monday 1/20/20
+### Objectives
+* Finish alignment method and test
 
-### Tuesday
-## objectives
+## Tuesday 1/21/20
+### objectives
 * Create animations for hex and port
 
-### Wednesday 
-## objectives 
-* Wednesday - Create distance pixel to inch conversion 
+## Wednesday 1/22/20
+### objectives 
+*Create distance pixel to inch conversion 
 
 
 
