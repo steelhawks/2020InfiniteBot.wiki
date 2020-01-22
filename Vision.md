@@ -89,12 +89,16 @@
 * fix distance inch pixel conversion for new camera - 5:00 - NOT DONE
 
 ## Monday 1/20/20
-### Objectives
-* Finish alignment method and test
+### objectives
+* finish alignment method for static alignment - 11:00 - DONE
+* install and build new OpenCV - 4:30 - CONTINUING
 
 ## Tuesday 1/21/20
 ### objectives
-* Create animations for hex and port
+* finish alignment method for c-curve alignment - 2:00 - DONE
+* get exposure and contrast working on ELP camera - 3:00 - DONE
+* install and build new OpenCV - 4:30 - DONE
+* create animations for hex and port - 4:30 - NOT DONE
 
 ## Wednesday 1/22/20
 ### objectives 
