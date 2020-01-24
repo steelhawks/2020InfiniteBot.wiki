@@ -102,10 +102,21 @@
 
 ## Wednesday 1/22/20
 ### objectives 
-*Create distance pixel to inch conversion 
+* refine calibration - 4:00 - DONE
+* finish up align code - 4:00 - DONE, need to test
 
+## Thursday 1/23/20
+### objectives
+* create and coin vision-pixel units - 10:00 - DONE
+* work on static align - 3:00 - DONE, always strays to the left
+* work on curve align - 4:30 - WIP, always starts far to the left
 
+## Friday 1/24/20
+### objectives
+* fix static align (dual stage alignment, stop at a certain radius and re-align)
+* test out alignment with loading bay and power port
 
+##
 # Resources
 Flask streaming with OpenCV 
 * https://www.pyimagesearch.com/2019/09/02/opencv-stream-video-to-web-browser-html-page/
