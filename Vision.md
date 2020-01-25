@@ -110,7 +110,7 @@
 * finish alignment method for c-curve alignment - 2:00 - DONE
 * get exposure and contrast working on ELP camera - 3:00 - DONE
 * install and build new OpenCV - 4:30 - DONE
-* create animations for hex and port - 4:30 - NOT DONE
+* create animations for hex and port - 4:30 - DONE
 
 ## Wednesday 1/22/20
 ### objectives 
@@ -125,8 +125,16 @@
 
 ## Friday 1/24/20
 ### objectives
-* fix static align (dual stage alignment, stop at a certain radius and re-align)
-* test out alignment with loading bay and power port
+* fix static align (dual stage alignment, stop at a certain radius and re-align)- DONE
+* test out alignment with loading bay and power port - DONE
+* calibrate port detection to extend to 30 ft - DONE
+* fix distance inch pixel conversion for new camera - 5:00 - DONE
+
+## Saturday 1/24/20
+### objectives 
+* calibrate ball detection for more lighting conditions 
+* test alignment (c-curve) more
+* start vision upon bootup
 
 ##
 # Resources
