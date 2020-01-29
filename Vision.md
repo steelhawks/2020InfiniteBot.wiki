@@ -136,6 +136,22 @@
 * test alignment (c-curve) more
 * start vision upon bootup
 
+## Monday 1/27/20
+### objectives 
+* restore hali's code :( - DONE
+
+## Tuesday 1/28/20
+### objectives 
+* Recalibrate hsv values and test alignment- NOT DONE
+* Merge Weijian's code with local vision directory - DONE
+
+## Friday 1/1/20
+### objectives 
+* Test fix for image filtering - Friday 1:00
+* Calibrate values for object detection -  Friday - 3:00
+* Find out best camera lens for long range port detection - Friday 5:00
+* Test alignment - Rest of day
+
 ##
 # Resources
 Flask streaming with OpenCV 
