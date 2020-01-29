@@ -132,9 +132,9 @@
 
 ## Saturday 1/24/20
 ### objectives 
-* calibrate ball detection for more lighting conditions 
-* test alignment (c-curve) more
-* start vision upon bootup
+* calibrate ball detection for more lighting conditions - git stash kinda deleted all our code...
+* test alignment (c-curve) more - git stash kinda deleted all our code...
+* start vision upon bootup - DONE
 
 ## Monday 1/27/20
 ### objectives 
