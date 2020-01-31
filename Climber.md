@@ -9,6 +9,7 @@
 * Figured out how to implement PID into our code
 * Have a reference code
 * Started elevator climber code
+* Finished double scissor lift code 
 
 # Resources/Docs
 * https://frc-pdr.readthedocs.io/en/latest/control/using_WPILIB's_pid_controller.html#implementing-a-basic-pid-control
