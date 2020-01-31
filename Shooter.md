@@ -5,6 +5,7 @@
 ## Accomplishments
 * Learned about default command
 * Initialize the TalonFX and the Solenoid
+* Using TalonSRX and no solenoids now
 * Finished Code and PID for shooter
 * Must test and tune PID more
 
