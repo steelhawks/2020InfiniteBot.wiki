@@ -152,6 +152,21 @@
 * Find out best camera lens for long range port detection - Friday 5:00
 * Test alignment - Rest of day
 
+## Saturday 1/1/20
+### objectives 
+Saturday
+-Fix animations-12:00-DONE
+-find best lens for long range port detection:2:00-DONE
+- test alignment-rest of day
+-replace network tables with websockets completely done- DONE
+-create dual camera support- DONE
+
+## Tuesday 
+### objectives
+-calibrate settings for long range camera
+- test alignment 
+- add button to swap camera ports 
+
 ##
 # Resources
 Flask streaming with OpenCV 
