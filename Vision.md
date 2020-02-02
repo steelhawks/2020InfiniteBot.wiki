@@ -142,30 +142,30 @@
 
 ## Tuesday 1/28/20
 ### objectives 
-* Recalibrate hsv values and test alignment- NOT DONE
-* Merge Weijian's code with local vision directory - DONE
+* recalibrate hsv values and test alignment- NOT DONE
+* merge Weijian's code with local vision directory - DONE
 
 ## Friday 1/1/20
 ### objectives 
-* Test fix for image filtering - Friday 1:00
-* Calibrate values for object detection -  Friday - 3:00
-* Find out best camera lens for long range port detection - Friday 5:00
-* Test alignment - Rest of day
+* test fix for image filtering - Friday 1:00
+* calibrate values for object detection -  Friday - 3:00
+* find out best camera lens for long range port detection - Friday 5:00
+* test alignment - Rest of day
 
 ## Saturday 1/1/20
 ### objectives 
 Saturday
--Fix animations-12:00-DONE
--find best lens for long range port detection:2:00-DONE
-- test alignment-rest of day
--replace network tables with websockets completely done- DONE
--create dual camera support- DONE
+* fix animations-12:00-DONE
+* find best lens for long range port detection:2:00-DONE
+* test alignment-rest of day
+* replace network tables with websockets completely done- DONE
+* create dual camera support- DONE
 
 ## Tuesday 
 ### objectives
--calibrate settings for long range camera
-- test alignment 
-- add button to swap camera ports 
+* calibrate settings for long range camera
+* test alignment 
+* add button to swap camera ports 
 
 ##
 # Resources
