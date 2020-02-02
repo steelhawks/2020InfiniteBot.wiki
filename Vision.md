@@ -156,10 +156,10 @@
 ### objectives 
 Saturday
 * fix animations-12:00-DONE
-* find best lens for long range port detection:2:00-DONE
-* test alignment-rest of day
-* replace network tables with websockets completely done- DONE
-* create dual camera support- DONE
+* find best lens for long range port detection - 2:00 - DONE
+* test alignment-rest of day - Tuesday
+* replace network tables with websockets completely done - DONE
+* create dual camera support - DONE
 
 ## Tuesday 
 ### objectives
