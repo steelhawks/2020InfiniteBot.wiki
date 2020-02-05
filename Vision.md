@@ -163,9 +163,17 @@ Saturday
 
 ## Tuesday 
 ### objectives
-* calibrate settings for long range camera
-* test alignment 
-* add button to swap camera ports 
+* calibrate settings for long range camera -DONE
+* test alignment - DONE
+* add button to swap camera ports - DONE
+
+### Friday
+## objectives
+* Add vision start method upon robot bootup - 1:00
+* Create new conversion formula for 3.6mm lens camera - 2:00
+* Separate alignment for different camera modes - 4:00
+* Work on integrating shooter and vision code - rest of day
+
 
 ##
 # Resources
