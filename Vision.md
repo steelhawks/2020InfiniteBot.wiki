@@ -167,8 +167,8 @@ Saturday
 * test alignment - DONE
 * add button to swap camera ports - DONE
 
-### Friday
-## objectives
+## Friday 1/7/20
+### objectives
 * Add vision start method upon robot bootup - 1:00
 * Create new conversion formula for 3.6mm lens camera - 2:00
 * Separate alignment for different camera modes - 4:00
@@ -177,8 +177,6 @@ Saturday
 
 ##
 # Resources
-Flask streaming with OpenCV 
-* https://www.pyimagesearch.com/2019/09/02/opencv-stream-video-to-web-browser-html-page/
 
 Gstreamer
 * https://gstreamer.freedesktop.org/documentation/?gi-language=c
@@ -190,5 +188,12 @@ Tensorflow
 Network Tables
 * https://github.com/robotpy/pynetworktables/blob/master/pynetworktables/table.py 
 
+Websockets
+Java
+*https://github.com/TooTallNate/Java-WebSocket
+Tornado (Jetson side)
+*https://www.tornadoweb.org/en/stable/index.html
+
 OpenCv
 *https://linuxize.com/post/how-to-install-opencv-on-ubuntu-18-04/
+*https://docs.opencv.org/4.1.2/
