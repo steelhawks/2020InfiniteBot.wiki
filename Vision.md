@@ -173,7 +173,7 @@ Saturday
 * Create new conversion formula for 3.6mm lens camera - 2:00
 * Separate alignment for different camera modes - 4:00
 * Work on integrating shooter and vision code - rest of day
-
+* Turn off and on light according to camera mode - 5:00
 
 ##
 # Resources
