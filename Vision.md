@@ -169,11 +169,11 @@ Saturday
 
 ## Friday 1/7/20
 ### objectives
-* Add vision start method upon robot bootup - 1:00
-* Create new conversion formula for 3.6mm lens camera - 2:00
-* Separate alignment for different camera modes - 4:00
-* Work on integrating shooter and vision code - rest of day
-* Turn off and on light according to camera mode - 5:00
+* Add vision start method upon robot bootup - 1:00 - DONE
+* Create new conversion formula for 3.6mm lens camera - 2:00 - DONE
+* Separate alignment for different camera modes - 4:00 - DONE
+* Work on integrating shooter and vision code - rest of day 
+* Turn off and on light according to camera mode - 5:00 - DONE
 
 ##
 # Resources
