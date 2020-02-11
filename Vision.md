@@ -199,15 +199,11 @@ Network Tables
 
 Websockets
 Java
-*
-https://github.com/TooTallNate/Java-WebSocket
+* https://github.com/TooTallNate/Java-WebSocket
 
 Tornado (Jetson side)
-*
-https://www.tornadoweb.org/en/stable/index.html
+* https://www.tornadoweb.org/en/stable/index.html
 
 OpenCv
-*
-https://linuxize.com/post/how-to-install-opencv-on-ubuntu-18-04/
-*
-https://docs.opencv.org/4.1.2/
+* https://linuxize.com/post/how-to-install-opencv-on-ubuntu-18-04/
+* https://docs.opencv.org/4.1.2/
