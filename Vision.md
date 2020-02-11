@@ -177,7 +177,12 @@ Saturday
 * bullfight with the robot! - rest of day
 
 ## Saturday 1/8/20
+### objectives
 * work on all types of alignment (ball, bay, and port) - DONE (very, very aggressive alignment)
+
+## Tuesday 2/11/20
+### objectives
+* finish final tunings for official chassis, and integrate HawkSight Vizion into PathCorder
 
 ##
 # Resources
