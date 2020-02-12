@@ -182,7 +182,9 @@ Saturday
 
 ## Tuesday 2/11/20
 ### objectives
-* finish final tunings for official chassis, and integrate HawkSight Vizion into PathCorder
+* finish final tunings for chassis - DONE
+* tune alignment for when the cameras are not in the center of the robot - DONE
+* integrate HawkSight Vizion into PathCorder - NOT DONE (waiting on Auton)
 
 ##
 # Resources
