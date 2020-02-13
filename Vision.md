@@ -186,9 +186,9 @@ Saturday
 * tune alignment for when the cameras are not in the center of the robot - DONE
 * integrate HawkSight Vizion into PathCorder - NOT DONE (waiting on Auton)
 
-## Thursday
+## Thursday 2/13/20
 ### objectives
-* integrate HawkSight Vision into PathCorder
+* integrate HawkSight Vizion into PathCorder
 
 ##
 # Resources
