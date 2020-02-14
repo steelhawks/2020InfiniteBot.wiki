@@ -188,7 +188,7 @@ Saturday
 
 ## Thursday 2/13/20
 ### objectives
-* integrate HawkSight Vizion into PathCorder
+* integrate HawkSight Vizion into PathCorder - NOT DONE (Auton has issues with long paths)
 
 ##
 # Resources
