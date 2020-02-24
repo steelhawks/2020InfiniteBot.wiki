@@ -145,29 +145,28 @@
 * recalibrate hsv values and test alignment- NOT DONE
 * merge Weijian's code with local vision directory - DONE
 
-## Friday 1/1/20
+## Friday 1/31/20
 ### objectives 
 * test fix for image filtering - Friday 1:00
 * calibrate values for object detection -  Friday - 3:00
 * find out best camera lens for long range port detection - Friday 5:00
 * test alignment - Rest of day
 
-## Saturday 1/1/20
-### objectives 
-Saturday
+## Saturday 2/1/20
+### objectives
 * fix animations-12:00-DONE
 * find best lens for long range port detection - 2:00 - DONE
 * test alignment-rest of day - Tuesday
 * replace network tables with websockets completely done - DONE
 * create dual camera support - DONE
 
-## Tuesday 
+## Tuesday 2/4/20
 ### objectives
 * calibrate settings for long range camera -DONE
 * test alignment - DONE
 * add button to swap camera ports - DONE
 
-## Friday 1/7/20
+## Friday 2/7/20
 ### objectives
 * add vision start method upon robot bootup - 1:00 - DONE
 * create new conversion formula for 3.6mm lens camera - 2:00 - DONE
@@ -176,7 +175,7 @@ Saturday
 * work on integrating shooter and vision code - rest of day 
 * bullfight with the robot! - rest of day
 
-## Saturday 1/8/20
+## Saturday 2/8/20
 ### objectives
 * work on all types of alignment (ball, bay, and port) - DONE (very, very aggressive alignment)
 
